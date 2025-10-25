@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Resource Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Resource Board</h1>
+        <div id="user-info" class="user-info" style="display: none;">
+            <img id="user-avatar" src="" alt="User Avatar">
+            <span id="user-name"></span>
+            <button id="logout-btn">Logout</button>
+        </div>
+        <button id="login-btn">Login with Google</button>
+    </header>
+
+    <main>
+        <form id="resource-form" style="display: none;">
+            <h2>Share a New Resource</h2>
+            <div class="form-group">
+                <label for="title">Title</label>
+                <input type="text" id="title" required>
+            </div>
+            <div class="form-group">
+                <label for="link">Link (URL)</label>
+                <input type="url" id="link" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea id="description" rows="3" required></textarea>
+            </div>
+            <button type="submit">Add Resource</button>
+        </form>
+
+        <section id="resource-list-container">
+            <h2>Shared Resources</h2>
+            <div id="resource-list">
+                </div>
+        </section>
+    </main>
+
+    <script src="https'://www.gstatic.com/firebasejs/12.4.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.4.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js"></script>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
